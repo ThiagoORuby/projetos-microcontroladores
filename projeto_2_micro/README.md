@@ -1,13 +1,6 @@
-<style>
-p {
- text-align: justify;
- text-indent: 20px;
-}
-</style>
-
 # Projeto 2 - Microcontroladores
 
-<iframe src="https://drive.google.com/file/d/1csxQUXCH2yNUHfaTIAyRJEi-sjITG8tN/preview" width="100%" height="400px" allow="autoplay"></iframe>
+[![Assista ao vídeo](imgs/thumb.png)](https://drive.google.com/file/d/1csxQUXCH2yNUHfaTIAyRJEi-sjITG8tN/view)
 
 ## **1\. DESCRIÇÃO**
 
